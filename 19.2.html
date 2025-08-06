@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+   <link rel="stylesheet" href="19.2.css" class="">
+  </head>
+  <body>
+    <div class="container">
+    <h2>Task Management</h2>
+    <form id="task-form">
+      <input type="text" id="content" placeholder="Content" required />
+      <input type="date" id="dueDate" required />
+      <select id="status" required>
+        <option value="">Choose status</option>
+        <option value="Pending">Pending</option>
+        <option value="Completed">Completed</option>
+      </select>
+      <input type="text" id="username" placeholder="Username" required />
+      <button type="submitBtn">Submit</button>
+    </form>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Content</th>
+          <th>Due date</th>
+          <th>Status</th>
+          <th>Assigned to</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="task-body">
+       
+      </tbody>
+    </table>
+  </div>
+    <script src="19.2.js"></script>
+  </body>
+</html>
